@@ -3,86 +3,147 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Обработка данных в приложении Moon Hisab для iPhone и iPad.">
-  <meta name="color-scheme" content="dark light">
-  <title>Политика конфиденциальности Moon Hisab</title>
-  <link rel="icon" href="./icon.png" type="image/png">
-  <link rel="stylesheet" href="./styles.css">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Какие данные хранит Moon Hisab на iPhone и iPad и как запросить их удаление. Privacy policy and deletion requests.">
+  <title>Moon Hisab · Политика конфиденциальности · Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #fff; --text: #172721; --subtle: #53645d; --accent: #006749; --line: #d6e0db }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #101714; --text: #f1f6f3; --subtle: #b4c4bd; --accent: #7ce3b5; --line: #34433b }
+    }
+    * { box-sizing: border-box }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 1.0625rem/1.55 -apple-system, BlinkMacSystemFont, system-ui, sans-serif; overflow-wrap: anywhere }
+    main { max-width: 44rem; margin: auto; padding: 0 clamp(1rem, 5vw, 2rem) 3rem }
+    article { padding-block: 1rem 2rem; scroll-margin-top: .25rem }
+    article + article { border-top: 2px solid var(--line) }
+    nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1rem }
+    nav strong { color: var(--accent); font-size: 1.12rem; letter-spacing: -.02em }
+    a { color: var(--accent); text-underline-offset: .18em }
+    nav a, footer a { display: inline-block; padding-block: .7rem }
+    a:focus-visible { outline: .16rem solid currentColor; outline-offset: .18rem }
+    h1, h2 { text-wrap: balance; hyphens: auto; letter-spacing: -.025em; line-height: 1.18 }
+    h1 { margin: 1rem 0 .7rem; font-size: clamp(1.35rem, 6vw, 2.25rem) }
+    h2 { margin: 2rem 0 .6rem; font-size: 1.25rem }
+    p { margin: .65rem 0 }
+    .meta { color: var(--subtle); font-size: .94rem; margin-bottom: 1.4rem }
+    footer { margin-top: 1.5rem; border-top: 1px solid var(--line) }
+    .brief { border: 1px solid var(--line); border-radius: .85rem; padding: 1rem 1.15rem; margin: 1.15rem 0 }
+    .brief h2 { margin: 0 0 .25rem; font-size: 1.1rem }
+    .brief p:last-child { margin-bottom: 0 }
+    .brand { font-weight: 700; text-decoration: none; color: var(--text); letter-spacing: -.02em }
+    .jump { display: flex; flex-wrap: wrap; gap: .35rem 1.25rem; font-size: .95rem }
+    .jump a { padding: .12rem 0 .5rem }
+    .date { color: var(--subtle); font-size: .93rem }
+    footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; column-gap: .8rem }
+    h2[id] { scroll-margin-top: 1.2rem }
+    @media print { nav a, footer { display: none } article + article { break-before: page } h2 { break-after: avoid } }
+  </style>
 </head>
 <body>
-  <header class="masthead wrap">
-    <a class="brand" href="./"><img src="./icon.png" alt="" width="36" height="36"><span>Moon Hisab</span></a>
-    <nav aria-label="Информация о приложении"><a href="./">Поддержка</a> <a href="./privacy.html" aria-current="page">Конфиденциальность</a></nav>
-  </header>
-  <main class="wrap">
-    <header class="intro">
-      <h1>Политика конфиденциальности Moon Hisab</h1>
-      <p class="edition">Редакция от 8 декабря 2026 года</p>
-    </header>
-    <section id="scope" aria-labelledby="heading-scope">
-      <h2 id="heading-scope">О политике</h2>
-      <p>Эта политика описывает обработку данных в Moon Hisab для iOS и iPadOS. Она не распространяется на Android-версию или сайт проекта: их обработка данных требует отдельной проверки.</p>
+<main>
+  <article id="ru" lang="ru" aria-labelledby="ru-title">
+    <nav aria-label="Язык документа"><a class="brand" href="https://ryogadjira-spec.github.io/moon-hisab-support/">Moon Hisab</a><a href="#en" lang="en" hreflang="en">English ↓</a></nav>
+    <h1 id="ru-title">Политика конфиденциальности</h1>
+    <p class="meta">iPhone и iPad · Редакция от 15 декабря 2026 года</p>
+    <p>Эта политика относится к версиям Moon Hisab 0.1.0 и 2.26.3 для iOS и iPadOS. Владелец приложения — Магомедбеков Гаджи Абудлатипович, физическое лицо. По вопросам о данных пишите на <a href="mailto:ryogadjira@gmail.com">ryogadjira@gmail.com</a>.</p>
+    <p>Для работы приложения аккаунт не нужен. Время намазов рассчитывается на устройстве. В приложении нет рекламы и рекламных или аналитических SDK. Moon Hisab не отслеживает ваши действия в других приложениях и на сайтах.</p>
+
+    <section class="brief" aria-labelledby="ru-short">
+      <h2 id="ru-short">Как удалить переписку</h2>
+      <p>Идентификатор чата, адрес электронной почты, сообщения и отметки о прочтении хранятся на сервере разработчика <strong>до запроса об удалении</strong>. Удаление приложения оставляет переписку на сервере.</p>
+      <p>Напишите на <a href="mailto:ryogadjira@gmail.com?subject=Moon%20Hisab%20%E2%80%94%20%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85">ryogadjira@gmail.com</a> с адреса, указанного в чате. Укажите, какие данные нужно удалить. Можно запросить удаление всей переписки, включая сообщения из предыдущей версии.</p>
     </section>
-    <section id="owner" aria-labelledby="heading-owner">
-      <h2 id="heading-owner">Владелец и обращения</h2>
-      <p>Владелец приложения: Магомедбеков Гаджи Абудлатипович, физическое лицо.</p>
-      <p>По вопросам работы приложения, конфиденциальности и обработки данных: <a href="mailto:ryogadjira@gmail.com">ryogadjira@gmail.com</a>. При обращении укажите, какой вопрос нужно решить; не отправляйте пароли и сведения, которые для этого не нужны.</p>
+    <nav class="jump" aria-label="Разделы"><a href="#ru-device">На устройстве</a><a href="#ru-chat">Чат</a><a href="#ru-services">Сервисы</a><a href="#ru-control">Удаление и копии</a></nav>
+
+    <h2 id="ru-device">Данные на устройстве</h2>
+    <p>На устройстве сохраняются выбранный город, координаты, часовой пояс, высота, метод расчёта, расписание, недавние места, настройки языка, оформления и напоминаний, отметки поста, закладки и позиции чтения. Набор данных зависит от версии и выбранных функций. Настройки и отметки остаются до их изменения, очистки в приложении или удаления локальных данных. Временные файлы могут удаляться или заменяться раньше.</p>
+    <p>В версии 2.26.3 приложение может сохранять расписание на период до 365 дней. Виджеты читают из общего локального файла сведения о месте и расписание на 15 дней. При обновлении расчёта приложение заменяет эти данные. Системные уведомления планируются на устройстве с вашего разрешения, без отправки разработчику push-токена. На экране блокировки могут отображаться виджеты и напоминания.</p>
+
+    <h2 id="ru-chat">Чат с разработчиком</h2>
+    <p>При открытии чата приложение связывается с mhbooks.panopticon.click. Идентификатор передаётся ещё до ввода почты, чтобы сервер мог найти диалог. Версия 0.1.0 использует случайный идентификатор переписки и передаёт версию протокола. Версия 2.26.3 передаёт версию приложения и идентификатор, который iOS выдаёт приложениям этого разработчика на устройстве (IDFV). Если IDFV недоступен, используется сохранённый случайный идентификатор.</p>
+    <p>Для отправки сообщения нужен адрес электронной почты. Сервер связывает его с диалогом. Разработчик видит адрес и сообщения, чтобы отвечать на обращения. Приложение сообщает серверу, какие сообщения прочитаны. После обновления старый диалог может не отображаться из-за смены идентификатора. Для его удаления используйте адрес почты, с которым обращались ранее.</p>
+    <p>После использования чата приложение может проверять ответы, пока оно открыто. В версии 2.26.3 вне экрана чата такие проверки выполняются в течение 45 дней после отправки сообщения или обнаружения непрочитанного ответа. Этот период может начаться заново. На срок хранения переписки он не влияет.</p>
+
+    <h2 id="ru-services">Поиск города и геолокация</h2>
+    <p>Можно выбрать город из встроенного списка без доступа к геопозиции. В версии 2.26.3 поиск по названию отправляет введённый текст на moon.panopticon.click после ввода трёх и более символов, пока вы ещё печатаете. Сервер использует его для подбора городов. Если локальных совпадений нет, сервер может передать поисковую строку в <a href="https://osmfoundation.org/wiki/Privacy_Policy">Nominatim (OpenStreetMap)</a>, а координаты найденных мест — в <a href="https://open-meteo.com/en/terms">Open-Meteo</a> для определения высоты.</p>
+    <p>С разрешения iOS приложение определяет местоположение и высоту, помогает рассчитать направление киблы и показать его на карте. Для определения названия места и часового пояса координаты могут передаваться службе геокодирования <a href="https://www.apple.com/legal/privacy/">Apple</a>. Приложение не отслеживает местоположение в фоновом режиме.</p>
+
+    <h2>Погода и карта киблы</h2>
+    <p><strong>Версия 0.1.0.</strong> При нажатии «Обновить облачность» приложение запрашивает данные у Open-Meteo и передаёт широту и долготу выбранного места без дополнительного округления.</p>
+    <p><strong>Версия 2.26.3.</strong> При загрузке экрана «Луна» и смене города на нём приложение запрашивает погоду автоматически. В этом запросе широта и долгота округляются до двух знаков после запятой. Можно выбрать город вручную.</p>
+    <p>Open-Meteo получает сетевой IP-адрес и параметры запроса. По <a href="https://open-meteo.com/en/terms">условиям бесплатного API Open-Meteo</a> технические журналы могут включать координаты. Сервис удаляет эти журналы через <strong>90 дней</strong>. По вопросам обработки данных можно написать на <a href="mailto:info@open-meteo.com">info@open-meteo.com</a>.</p>
+    <p>Карта киблы в версии 2.26.3 получает спутниковые снимки у <a href="https://www.esri.com/en-us/privacy/privacy-statements/privacy-statement">Esri</a>, а фрагменты тёмной карты — у <a href="https://carto.com/privacy/">CARTO</a> через <a href="https://www.fastly.com/privacy">Fastly</a>. Номера фрагментов и масштаб показывают область просмотра. Если карта центрирована на пользователе, крупный масштаб может раскрыть точное местоположение.</p>
+    <p>По <a href="https://www.carto.com/legal/basemap-terms/">условиям CARTO Basemaps</a> компания сокращает IP-адрес при получении запроса и хранит такие журналы в США <strong>30 дней</strong>, затем удаляет их. Этот срок относится только к журналам CARTO. У Esri и Fastly свои правила хранения.</p>
+
+    <h2>Коран, Тафсир и загружаемые файлы</h2>
+    <p>Текст Корана входит в приложение. По вашему выбору оно загружает с <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement#security-and-retention">GitHub</a> тафсиры, а в версии 2.26.3 также 604 страницы Мусхафа Дар аль-Маарифа. Первая страница загружается отдельно и при необходимости повторно. Приложение может проверять наличие новых версий файлов тафсиров.</p>
+    <p>GitHub и его сеть доставки получают сетевые данные запроса и имена файлов. Поиск по Корану, закладки и позиции чтения обрабатываются на устройстве. Скачанные материалы доступны без сети до их удаления или замены. Приложение помечает каталоги загруженных тафсиров и страниц Мусхафа для исключения из системной резервной копии.</p>
+
+    <h2>Обновления, ссылки и отправка данных</h2>
+    <p>При запуске, возврате в приложение и фоновом обновлении, разрешённом iOS, Moon Hisab может проверить новую версию в App Store. Apple получает идентификатор приложения и код региона магазина. Если регион неизвестен, может использоваться регион устройства или Россия по умолчанию.</p>
+    <p>В версии 2.26.3 ссылка на расчёт из предупреждения в Рузнаме открывает moon.panopticon.click с названием города, координатами, часовым поясом, датой и методом расчёта. Эти параметры видны сайту и могут остаться в истории браузера.</p>
+    <p>При отправке письма данные получат почтовый сервис и адресат. Команда «Поделиться» открывает системное меню. Вы выбираете, куда отправить или сохранить расписание. Проверьте, какие сведения о месте видны на изображении. Сохранение в «Фото» может потребовать разрешения iOS.</p>
+
+    <h2 id="ru-control">Журналы, резервные копии и удаление</h2>
+    <p>При сетевых запросах серверы и сети доставки получают IP-адрес, время, путь запроса и технические заголовки. Эти данные могут попадать в журналы для диагностики и защиты сервиса. Путь запроса может содержать название города. Для связанных с вами данных, которые разработчик сохраняет в переписке, запросах и собственных журналах, действует правило хранения до запроса об удалении. Запрос может охватывать все данные, которые можно связать с вами.</p>
+    <p>Сроки сторонних сервисов определяются их правилами, ссылки на которые приведены выше. Эти сервисы могут обрабатывать данные за пределами вашей страны. Для журналов поиска, доставки файлов и карт нет единого срока хранения. Удаление приложения само по себе не удаляет записи у внешних сервисов.</p>
+    <p>В настройках iOS можно отозвать доступ к геолокации и уведомлениям, а также отключить фоновое обновление. После отзыва разрешения ранее выбранное место остаётся на устройстве. Его можно изменить в приложении. Чтобы удалить локальные документы и настройки, выберите «Удалить приложение». При сгрузке приложения они сохраняются. Отдельные системные идентификаторы, например запись в Связке ключей, могут сохраниться.</p>
+    <p>Системные резервные копии устройства, если они включены, и экспортированные файлы управляются отдельно. Их можно удалить в соответствующем сервисе или месте хранения. Для данных в резервных копиях разработчика, если такие копии есть, укажите в обращении, что запрос касается и копий. Обновление резервных копий может происходить отдельно от удаления из рабочей базы.</p>
+    <p>Чтобы получить копию своих данных, исправить или удалить их, отозвать согласие либо уточнить сроки хранения, напишите на <a href="mailto:ryogadjira@gmail.com">ryogadjira@gmail.com</a>. Если у вас нет доступа к прежней почте или вы не указывали адрес, опишите ситуацию и примерное время обращения. Для поиска записи и защиты переписки может потребоваться уточнение. Не присылайте пароли, коды подтверждения и лишние личные сведения.</p>
+    <footer><a href="https://ryogadjira-spec.github.io/moon-hisab-support/">Поддержка</a><a href="#ru">К началу ↑</a></footer>
+  </article>
+  <article id="en" lang="en" aria-labelledby="en-title">
+    <nav aria-label="Document language"><a class="brand" href="https://ryogadjira-spec.github.io/moon-hisab-support/">Moon Hisab</a><a href="#ru" lang="ru" hreflang="ru">Русский ↑</a></nav>
+    <h1 id="en-title">Privacy Policy</h1>
+    <p class="meta">iPhone and iPad · Updated December 15, 2026</p>
+    <p>This policy covers Moon Hisab versions 0.1.0 and 2.26.3 for iOS and iPadOS. The app is owned by <span lang="ru">Магомедбеков Гаджи Абудлатипович</span>, an individual developer. For privacy questions, contact <a href="mailto:ryogadjira@gmail.com">ryogadjira@gmail.com</a>.</p>
+    <p>You can use the app without an account. Prayer times are calculated on your device. The app contains no ads, advertising SDKs or analytics SDKs. Moon Hisab does not track your activity across other apps or websites.</p>
+
+    <section class="brief" aria-labelledby="en-short">
+      <h2 id="en-short">How to delete a conversation</h2>
+      <p>The developer’s server keeps your chat identifier, email address, messages and read status <strong>until you request deletion</strong>. Deleting the app leaves the conversation on the server.</p>
+      <p>Write to <a href="mailto:ryogadjira@gmail.com?subject=Moon%20Hisab%20data%20deletion">ryogadjira@gmail.com</a> from the email address you used in the chat. Tell us what to delete. You can request deletion of all conversations, including messages from the previous version.</p>
     </section>
-    <section id="local" aria-labelledby="heading-local">
-      <h2 id="heading-local">Данные на устройстве</h2>
-      <p>Приложение сохраняет выбранное место и координаты, часовой пояс, недавние места, метод расчёта и поправки, настройки оформления и уведомлений, отметки поста, закладки и позицию чтения Корана. Расписание рассчитывается на устройстве. Виджет читает общий локальный файл расписания через App Group.</p>
-      <p>У приложения нет собственного входа в аккаунт, рекламных или аналитических SDK. История чтения и настройки не отправляются разработчику автоматически. Данные приложения могут входить в системную резервную копию, если это допускают ваши настройки iOS.</p>
-    </section>
-    <section id="location" aria-labelledby="heading-location">
-      <h2 id="heading-location">Геолокация и службы Apple</h2>
-      <p>Геолокация используется с разрешения iOS для определения места, расчётов и работы компаса киблы. Постоянное фоновое отслеживание не используется. Город или координаты можно выбрать вручную.</p>
-      <p>При определении места по GPS приложение обращается к системной службе геокодирования Apple, чтобы получить название места и часовой пояс. Этот запрос может передавать координаты Apple; обработка службой Apple регулируется её правилами конфиденциальности. Разработчик не получает результаты через собственный сервер.</p>
-    </section>
-    <section id="chat" aria-labelledby="heading-chat">
-      <h2 id="heading-chat">Чат с разработчиком</h2>
-      <p>При первом открытии чата приложение сохраняет на устройстве случайный идентификатор переписки и передаёт его вместе с версией протокола на сервер mhbooks.panopticon.click. Когда вы вводите электронную почту и отправляете сообщения, сервер сохраняет адрес и текст сообщений с этим идентификатором. После первого использования чата приложение может проверять новые сообщения, пока открыто.</p>
-      <p>Идентификатор, адрес почты и переписка используются для работы чата и ответов разработчика. Эти данные хранятся до запроса об удалении. Чтобы удалить данные чата, напишите на <a href="mailto:ryogadjira@gmail.com">ryogadjira@gmail.com</a> с адреса, который указали в чате. Удаление приложения само по себе не удаляет переписку с сервера.</p>
-    </section>
-    <section id="updates" aria-labelledby="heading-updates">
-      <h2 id="heading-updates">Проверка обновлений</h2>
-      <p>При открытии приложения и при фоновой проверке Moon Hisab запрашивает у Apple актуальную версию для вашего региона магазина. Запрос содержит идентификатор приложения и код региона.</p>
-    </section>
-    <section id="reading" aria-labelledby="heading-reading">
-      <h2 id="heading-reading">Чтение Корана и загрузка тафсиров</h2>
-      <p>Текст Корана входит в состав приложения и доступен без интернета. Выбранное толкование загружается с GitHub по HTTPS. GitHub получает сетевые данные запроса и имя выбранного файла. После загрузки тафсир можно читать без интернета.</p>
-    </section>
-    <section id="weather" aria-labelledby="heading-weather">
-      <h2 id="heading-weather">Облачность и Open-Meteo</h2>
-      <p>Облачность запрашивается только при нажатии «Обновить облачность». Приложение отправляет по HTTPS широту и долготу выбранного места без дополнительного округления в API Open-Meteo. Это могут быть точные координаты устройства либо место, выбранное вручную. Open-Meteo также получает IP-адрес сетевого соединения и технические сведения HTTP-запроса.</p>
-      <p>Координаты нужны для получения облачности. Open-Meteo сообщает, что использует технические данные для обслуживания сервиса и предотвращения злоупотреблений; журналы запросов могут включать координаты и удаляются через 90 дней. Эти журналы находятся у провайдера, а не на устройстве.</p>
-      <p>Провайдер — OpenMeteo GmbH, Швейцария. Приложение обращается к внешнему сервису через интернет; оно не гарантирует хранение его журналов в стране пользователя. Чтобы не передавать ему данные, не нажимайте кнопку обновления облачности. Расчёты намазов, календарь и чтение Корана доступны без этого запроса.</p>
-    </section>
-    <section id="notifications" aria-labelledby="heading-notifications">
-      <h2 id="heading-notifications">Уведомления</h2>
-      <p>Напоминания планируются локально средствами iOS после вашего разрешения. Для них приложение не регистрируется на собственном push-сервере и не отправляет разработчику push-токен. Отключить уведомления можно в настройках приложения или iOS.</p>
-    </section>
-    <section id="sharing" aria-labelledby="heading-sharing">
-      <h2 id="heading-sharing">Экспорт и обращения</h2>
-      <p>Кнопка «Написать в поддержку» открывает почтовое приложение. Если вы отправите письмо, почтовый сервис и получатель получат текст сообщения и сведения вашей почты. Moon Hisab не отправляет письмо и не прикладывает диагностику автоматически.</p>
-      <p>Экспорт расписания и карточек запускает системное меню «Поделиться». Данные передаются только в выбранное вами приложение или место сохранения. Сохранённые и отправленные копии управляются отдельно от Moon Hisab.</p>
-    </section>
-    <section id="choices" aria-labelledby="heading-choices">
-      <h2 id="heading-choices">Управление и удаление</h2>
-      <p>Разрешение геолокации и уведомления можно отозвать в настройках iOS. Это не удаляет уже сохранённые координаты; выбранное место можно изменить в приложении. Запросы облачности не выполняются автоматически.</p>
-      <p>Для удаления локальных данных используйте удаление приложения в iOS, а не «Сгрузить приложение». Резервные копии и ранее экспортированные файлы необходимо удалять отдельно средствами соответствующих сервисов.</p>
-      <p>Удаление приложения не удаляет уже переданные журналы Open-Meteo. По вопросам данных у провайдера можно обратиться на <a href="mailto:info@open-meteo.com">info@open-meteo.com</a>; его политика предусматривает удаление журналов через 90 дней. Вопросы об обработке данных приложением можно направить владельцу по контакту, указанному в этой политике.</p>
-    </section>
-    <section id="changes" aria-labelledby="heading-changes">
-      <h2 id="heading-changes">Обновление политики</h2>
-      <p>При изменении функций или используемых сервисов политика будет обновлена. Дата редакции указана в начале документа.</p>
-    </section>
-    <section aria-labelledby="sources">
-      <h2 id="sources">Политики сервисов</h2>
-      <ul class="sources">
-        <li><a href="https://open-meteo.com/en/terms">Условия и конфиденциальность Open-Meteo</a></li>
-        <li><a href="https://www.apple.com/legal/privacy/">Политика конфиденциальности Apple</a></li>
-      </ul>
-    </section>
-  </main>
+    <nav class="jump" aria-label="Sections"><a href="#en-device">On your device</a><a href="#en-chat">Chat</a><a href="#en-services">Services</a><a href="#en-control">Deletion and backups</a></nav>
+
+    <h2 id="en-device">On your device</h2>
+    <p>Depending on your version and the features you use, Moon Hisab saves your city, coordinates, time zone, elevation, calculation method, schedule, recent locations, language, appearance, reminder settings, fasting records, bookmarks and reading positions on the device. Preferences and saved items remain until you change them, clear them in the app or remove local data. Temporary files may be replaced or removed sooner.</p>
+    <p>Version 2.26.3 can cache up to 365 days of prayer times. Widgets read location details and a 15-day schedule from a shared local file. New calculations replace this data. With your permission, iOS schedules reminders on your device without sending the developer a push token. Widgets and reminders may appear on your Lock Screen.</p>
+
+    <h2 id="en-chat">Developer support chat</h2>
+    <p>Opening chat connects to mhbooks.panopticon.click. The app sends an identifier before you enter an email address so the server can find your conversation. Version 0.1.0 uses a random conversation identifier and sends the protocol version. Version 2.26.3 sends the app version and the identifier that iOS provides for this developer’s apps on your device (IDFV). If unavailable, the app uses a saved random identifier.</p>
+    <p>To send a message you need to provide an email address. The server links it to the conversation. The developer can see your address and messages to reply to you. The app tells the server which messages you have read. A change of identifier can make previous conversations disappear from view after an update. To have them deleted, contact us using your original email address.</p>
+    <p>After you use chat, the app may check for replies while it is open. In version 2.26.3, checks outside the chat screen run for 45 days after sending a message or detecting an unread reply. This window can restart. It does not change how long messages are stored.</p>
+
+    <h2 id="en-services">City search and location</h2>
+    <p>You can choose a preset city without granting location access. In version 2.26.3, city search sends your query to moon.panopticon.click to find matching cities once you enter three or more characters. This can happen while you are typing. If there is no local match, the server may pass your search text to <a href="https://osmfoundation.org/wiki/Privacy_Policy">Nominatim (OpenStreetMap)</a> and the coordinates of matching places to <a href="https://open-meteo.com/en/terms">Open-Meteo</a> for elevation data.</p>
+    <p>With your permission, the app can obtain your location and elevation, calculate the Qibla direction and display it on a map. It may send coordinates to <a href="https://www.apple.com/legal/privacy/">Apple</a> for reverse geocoding to identify the place and time zone. The app does not track your location in the background.</p>
+
+    <h2>Weather and the Qibla map</h2>
+    <p><strong>Version 0.1.0.</strong> Tapping the cloud cover refresh button sends the selected latitude and longitude to Open-Meteo without additional rounding.</p>
+    <p><strong>Version 2.26.3.</strong> The app requests weather automatically when the Moon screen loads and when you change the city there. Latitude and longitude in this request are rounded to two decimal places. You can choose a city manually.</p>
+    <p>Open-Meteo receives your network IP address and request parameters. Under <a href="https://open-meteo.com/en/terms">Open-Meteo’s free API terms</a>, technical logs may contain coordinates. The service deletes these logs after <strong>90 days</strong>. For privacy inquiries, contact <a href="mailto:info@open-meteo.com">info@open-meteo.com</a>.</p>
+    <p>The Qibla map in version 2.26.3 requests satellite imagery from <a href="https://www.esri.com/en-us/privacy/privacy-statements/privacy-statement">Esri</a> and dark map tiles from <a href="https://carto.com/privacy/">CARTO</a> through <a href="https://www.fastly.com/privacy">Fastly</a>. Tile numbers and zoom levels reveal the area in view. At high zoom, a map centered on you can reveal your precise location.</p>
+    <p>Under the <a href="https://www.carto.com/legal/basemap-terms/">CARTO Basemaps terms</a>, CARTO truncates IP addresses on receipt, stores the resulting logs in the United States for <strong>30 days</strong>, then deletes them. This period applies only to CARTO’s logs. Esri and Fastly have their own retention policies.</p>
+
+    <h2>Quran, Tafsir and downloads</h2>
+    <p>The Quran text is included in the app. On request, Moon Hisab downloads commentaries from <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement#security-and-retention">GitHub</a>. Version 2.26.3 can also download the 604 pages of the Dar al-Maarifa Mushaf. Page one is downloaded separately and may be requested again if needed. The app can check for updated Tafsir files.</p>
+    <p>GitHub and its delivery network receive network request data and file names. Quran text searches, bookmarks and reading positions are processed on your device. Downloads remain available offline until deleted or replaced. The app marks directories containing downloaded commentaries and Mushaf pages for exclusion from device backups.</p>
+
+    <h2>Updates, links and sharing</h2>
+    <p>At launch, when you return to the app and during background refresh allowed by iOS, Moon Hisab may check the App Store for updates. Apple receives the app’s bundle identifier and store region. If the region is unavailable, the app may use the device region or default to Russia.</p>
+    <p>In version 2.26.3, following a calculation link from a prayer schedule warning opens moon.panopticon.click with the city, coordinates, time zone, date and calculation method. The site can read these parameters and the link may remain in your browser history.</p>
+    <p>When you email support, your mail provider and the recipient receive the message. Share opens the system share sheet. You choose where to send or save your schedule. Check what location details appear in the image. iOS may request permission to save images to Photos.</p>
+
+    <h2 id="en-control">Logs, backups and deletion</h2>
+    <p>Servers and delivery networks receive your IP address, time of request, request path and technical headers. They may log this information for troubleshooting and security. A request path may contain a city name. The developer retains data linked to you in correspondence, requests and the developer’s own logs until you request deletion. Your request can cover all records that can be linked to you.</p>
+    <p>Third-party providers follow the policies linked above. They may process data outside your country. There is no single retention period for search, file delivery and map logs. Deleting the app does not erase records held by external providers.</p>
+    <p>In iOS Settings you can revoke location and notification permissions and disable Background App Refresh. Revoking permission leaves your saved location in place. You can change it in the app. Use Delete App to remove local documents and preferences. Offloading keeps them. Some system identifiers, such as a Keychain entry, may remain.</p>
+    <p>You manage device backups, if enabled, and exported files separately. Delete them through the relevant service or storage location. If you want your request to cover any backups held by the developer, please mention this in your message. Backups may be updated separately from deletion in the active database.</p>
+    <p>To obtain a copy of your data, correct or delete it, withdraw consent or ask about retention, email <a href="mailto:ryogadjira@gmail.com">ryogadjira@gmail.com</a>. If you no longer have access to the original email address or did not provide one, describe the situation and the approximate date of your contact. Further details may be needed to locate records and protect your correspondence. Do not send passwords, verification codes or unnecessary personal information.</p>
+    <footer><a href="https://ryogadjira-spec.github.io/moon-hisab-support/">Support</a><a href="#en">Back to top ↑</a></footer>
+  </article>
+</main>
 </body>
 </html>
