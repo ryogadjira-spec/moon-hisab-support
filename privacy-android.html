@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <title>Moon Hisab для Android — Политика конфиденциальности / Privacy policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #fcfbf8;
+      --ink: #25241f;
+      --muted: #605e57;
+      --line: #d9d5ca;
+      --accent: #76510e;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101116;
+        --ink: #f0ede6;
+        --muted: #bfbdbe;
+        --line: #373942;
+        --accent: #edc879;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: clamp(1rem, .94rem + .24vw, 1.1rem)/1.65 system-ui, sans-serif;
+      overflow-wrap: anywhere;
+    }
+    main {
+      max-width: 46rem;
+      padding-inline: clamp(1.1rem, 5vw, 2.5rem);
+      margin-inline: auto;
+    }
+    article { padding-block: clamp(.8rem, 3vw, 2rem) 3rem; }
+    article + article { border-top: 1px solid var(--line); }
+    header, nav { display: flex; align-items: center; gap: .25rem 1.25rem; flex-wrap: wrap; }
+    header {
+      justify-content: space-between;
+      padding-bottom: .55rem;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand { display: inline-flex; align-items: center; gap: .7rem; font-weight: 680; }
+    .brand::before {
+      content: "";
+      width: 1.3rem;
+      height: 1.3rem;
+      border-radius: 50%;
+      box-shadow: inset .41rem -.21rem 0 var(--accent);
+      transform: rotate(-18deg);
+    }
+    a { color: var(--accent); text-underline-offset: .18em; text-decoration-thickness: .06em; }
+    a:focus-visible { outline: .15rem solid currentColor; outline-offset: .22rem; }
+    nav, .meta, .end { font-size: .93em; color: var(--muted); }
+    nav a, .end a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+    h1, h2 { line-height: 1.2; text-wrap: balance; }
+    h1 { font-size: clamp(1.4rem, 5.9vw, 2.3rem); margin: 1em 0 .32em; letter-spacing: -.03em; }
+    h2 { margin: 1.75em 0 .52em; font-size: 1.28em; letter-spacing: -.015em; }
+    p, li { margin: .65em 0; }
+    ul { padding-inline-start: 1.25em; }
+    li::marker { color: var(--accent); }
+    code { font: .91em ui-monospace, monospace; }
+    .meta { margin-top: 0; }
+    .end { margin: 1.5rem 0 0; }
+    [id] { scroll-margin-block-start: 1rem; }
+    @media print {
+      :root { --bg: white; --ink: black; --muted: #333; --line: #bbb; --accent: black; }
+      body { font-size: 10.5pt; }
+      main { padding: 0; max-width: none; }
+      nav, .end, .brand::before { display: none; }
+      h1, h2 { break-after: avoid; }
+      p, li { orphans: 3; widows: 3; }
+      article + article { break-before: page; border: 0; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <article id="ru" lang="ru" aria-labelledby="title-ru">
+    <header>
+      <span class="brand">Moon Hisab</span>
+      <nav aria-label="Навигация">
+        <a href="#delete-ru">Удаление данных</a>
+        <a href="#en" lang="en" hreflang="en">English</a>
+      </nav>
+    </header>
+    <h1 id="title-ru">Политика конфиденциальности</h1>
+    <p class="meta">Moon Hisab для Android · Версия 0.2 (72)<br>Редакция от <time datetime="2026-12-17">17 декабря 2026 года</time></p>
+    <p>Владелец приложения Moon Hisab (<code>com.panopticon.moonhisab</code>) — Магомедбеков Гаджи Абудлатипович. По вопросам обработки данных пишите на <a href="mailto:ryogadjira@gmail.com">ryogadjira@gmail.com</a>.</p>
+    <p>В приложении нет регистрации. Время намазов и астрономические данные рассчитываются на устройстве. Вы можете выбрать город из списка или ввести координаты вручную, не предоставляя доступ к геолокации телефона.</p>
+
+    <h2>Что сохраняется на устройстве</h2>
+    <p>Moon Hisab хранит выбранный город, координаты, высоту, часовой пояс, метод расчёта, поправки и расписание. На телефоне также сохраняются настройки языка, оформления, напоминаний и виджетов, загруженные книги и страницы Корана, закладки, избранное, место чтения и временные файлы.</p>
+    <p>Для диагностики приложение ведёт локальный журнал запусков, расчётов и ошибок. Вы можете скопировать его. Перед отправкой журнала другому человеку проверьте, какие сведения в нём есть.</p>
+    <p>Если вы выберете «Сохранить настройки в файл», приложение запишет в выбранное хранилище сведения о месте, включая координаты, метод расчёта, поправки, язык, параметры напоминаний и прозрачность виджета. Книги, информация о покупках и идентификатор устройства в файл не входят.</p>
+
+    <h2>Город, геолокация и карта</h2>
+    <p>При поиске города приложение отправляет введённый текст на <bdi>moon.panopticon.click</bdi> для подбора вариантов. Поиск начинается после ввода трёх символов и короткой паузы. Для уточнения результатов сервер может обращаться к внешним сервисам поиска мест и высот, включая Nominatim и Open-Meteo.</p>
+    <p>С вашего разрешения приложение получает приблизительное или точное местоположение через Android и сервисы Google Play. Оно используется для выбора места расчёта и определения направления Киблы. Чтобы узнать название места, приложение передаёт координаты системному геокодеру Android, который может обращаться к сети.</p>
+    <p>При автоматическом определении города приложение планирует повторные попытки уточнить местоположение каждые два часа. Их выполнение зависит от разрешений и ограничений Android. Выбор города вручную отключает автоматическое обновление. Разрешение на геолокацию можно отозвать в настройках Android для Moon Hisab.</p>
+    <ul>
+      <li><strong>Погода.</strong> Для прогноза в разделе «Луна» приложение отправляет в Open-Meteo координаты выбранного места без дополнительного округления. При ручном выборе это координаты выбранного города или введённой точки. При автоматическом определении это могут быть точные координаты телефона.</li>
+      <li><strong>Карта Киблы.</strong> При загрузке участков карты запросы получают Esri или CARTO через Fastly. По этим запросам можно определить район, который отображается на экране.</li>
+    </ul>
+
+    <h2>Книги и Коран</h2>
+    <p>При загрузке и обновлении раздела «Книги» приложение отправляет идентификатор устройства <code>ANDROID_ID</code> на <bdi>mhbooks.panopticon.click</bdi>. Сервер проверяет, какие ранее приобретённые книги доступны этому устройству. При запросе ключа для загрузки книги сервер получает также код книги. В этой версии покупка книг в приложении отключена.</p>
+    <p>При загрузке книг, обложек и страниц Корана поставщики файлов, включая GitHub и <bdi>tafsir.app</bdi>, получают сетевой запрос с IP-адресом и адресом файла. При открытии книги выбранная программа для чтения PDF получает доступ к этому файлу.</p>
+
+    <h2>Сайт и обращения в поддержку</h2>
+    <p>Если вы откроете расписание на сайте из приложения, браузер получит ссылку с названием места, координатами, часовым поясом, датой и методом расчёта. Сайт Moon Hisab может передать координаты без дополнительного округления своему серверу, погодному сервису Open-Meteo и сервису карты неба Stellarium Web, в том числе до открытия раздела «Небо».</p>
+    <p>Ссылки на Telegram открываются во внешнем приложении или браузере. Если вы напишете в поддержку, получатель увидит ваш адрес электронной почты или данные профиля, доступные в Telegram, а также текст и приложенные файлы. Эти сведения нужны, чтобы разобраться в вопросе и ответить вам.</p>
+
+    <h2>Защита и сроки хранения</h2>
+    <p>Для сетевых обращений приложение использует HTTPS. Серверы и поставщики сетевой инфраструктуры могут сохранять в технических журналах IP-адрес, время, адрес запроса и его параметры. В зависимости от функции это могут быть текст поиска, координаты или код запрошенного материала.</p>
+    <p>Данные доступа к книгам нужны для повторной проверки ранее выданного доступа. Сроки хранения таких записей, обращений в поддержку, технических журналов и резервных копий могут различаться. Точный срок для конкретной записи можно уточнить у владельца приложения. Внешние сервисы обрабатывают и хранят полученные данные по своим правилам.</p>
+
+    <h2 id="delete-ru">Как удалить данные</h2>
+    <ul>
+      <li><strong>На телефоне.</strong> Данные приложения хранятся до их замены, очистки или удаления приложения. В настройках Moon Hisab можно отдельно удалить загруженные страницы Корана. Чтобы очистить журнал, откройте «О приложении» → «Журнал» → «Очистить журнал». Все локальные данные приложения можно очистить в настройках Android.</li>
+      <li><strong>Файлы и копии.</strong> Удалите экспортированные файлы и сохранённые копии отдельно в том хранилище, куда вы их поместили. Если включено резервное копирование Android, управлять копиями можно в настройках Google и Android.</li>
+      <li><strong>На сервере.</strong> Удаление приложения с телефона не удаляет серверные записи. Чтобы уточнить, какие сведения о вас хранятся, запросить исправление или удаление данных, напишите на <a href="mailto:ryogadjira@gmail.com">ryogadjira@gmail.com</a>. Укажите Moon Hisab для Android и опишите запрос. Если вопрос касается книги, укажите номер заказа, если он у вас есть. Пароли и банковские данные не нужны.</li>
+    </ul>
+    <p>Если удалить связь устройства с заказом, вы можете потерять доступ к книге. Изменения в резервных копиях могут происходить позже, чем в основной базе.</p>
+    <p class="end"><a href="#ru">В начало</a></p>
+  </article>
+
+  <article id="en" lang="en" aria-labelledby="title-en">
+    <header>
+      <span class="brand">Moon Hisab</span>
+      <nav aria-label="Navigation">
+        <a href="#delete-en">Delete your data</a>
+        <a href="#ru" lang="ru" hreflang="ru">Русский</a>
+      </nav>
+    </header>
+    <h1 id="title-en">Privacy policy</h1>
+    <p class="meta">Moon Hisab for Android · Version 0.2 (72)<br>Updated <time datetime="2026-12-17">17 December 2026</time></p>
+    <p><span lang="ru">Магомедбеков Гаджи Абудлатипович</span> owns Moon Hisab (<code>com.panopticon.moonhisab</code>). For privacy questions, email <a href="mailto:ryogadjira@gmail.com">ryogadjira@gmail.com</a>.</p>
+    <p>The app has no account registration. It calculates prayer times and astronomical information on your device. You can choose a city from the list or enter coordinates manually without giving the app access to your phone’s location.</p>
+
+    <h2>What stays on your device</h2>
+    <p>Moon Hisab stores the selected city, coordinates, elevation, time zone, calculation method, adjustments and prayer schedule. Your phone also stores language, appearance, reminder and widget settings, downloaded books and Quran pages, bookmarks, favourites, reading position and temporary files.</p>
+    <p>The app keeps a local diagnostic log of app launches, calculations and errors. You can copy this log. Please check what it contains before sharing it with anyone.</p>
+    <p>If you choose “Save settings to a file”, the app saves your selected location, including coordinates, calculation method, adjustments, language, reminder settings and widget transparency to the storage location you choose. The file excludes books, purchase information and the device identifier.</p>
+
+    <h2>City search, location and maps</h2>
+    <p>When you search for a city, the app sends the text you type to <bdi>moon.panopticon.click</bdi> to find matches. Search starts after you enter three characters and pause briefly. To refine the results, the server may contact external place search and elevation services, including Nominatim and Open-Meteo.</p>
+    <p>With your permission, the app obtains your approximate or precise location through Android and Google Play services. It uses your location to select a place for calculations and determine the Qibla direction. To identify a place by name, the app sends coordinates to the Android geocoder, which may use a network service.</p>
+    <p>When automatic location is active, the app schedules an attempt to update your location every two hours. Whether an update runs depends on Android permissions and system restrictions. Selecting a city manually turns off automatic updates. You can revoke location access in the Android settings for Moon Hisab.</p>
+    <ul>
+      <li><strong>Weather.</strong> To show weather on the Moon screen, the app sends the selected coordinates to Open-Meteo without further rounding. For manual selection, these are the coordinates of the city or point you entered. With automatic location, they may be your phone’s precise coordinates.</li>
+      <li><strong>Qibla map.</strong> Map tiles are requested from Esri or from CARTO via Fastly. These requests can reveal the area displayed on your screen.</li>
+    </ul>
+
+    <h2>Books and the Quran</h2>
+    <p>When the Books library loads or refreshes, the app sends the <code>ANDROID_ID</code> device identifier to <bdi>mhbooks.panopticon.click</bdi>. The server checks which previously purchased books this device can access. When the app requests a key to download a book, the server also receives the book identifier. In-app book purchases are disabled in this version.</p>
+    <p>When you download books, covers or Quran pages, file providers including GitHub and <bdi>tafsir.app</bdi> receive a network request with your IP address and the requested file’s address. When you open a book, your selected PDF reader receives access to that file.</p>
+
+    <h2>Website and support</h2>
+    <p>If you open the prayer schedule on the website from the app, your browser receives a link containing the place name, coordinates, time zone, date and calculation method. The Moon Hisab website may send the coordinates without further rounding to its own server, Open-Meteo for weather and Stellarium Web for the sky map, even before you open the Sky section.</p>
+    <p>Telegram links open in an external app or browser. If you contact support, the recipient can see your email address or the profile details visible on Telegram, as well as your message and any attachments. This information helps support investigate your question and reply.</p>
+
+    <h2>Security and retention</h2>
+    <p>The app uses HTTPS for network requests. Servers and network infrastructure providers may record your IP address, the time, the requested address and its parameters in technical logs. Depending on the feature, these may include search text, coordinates or a content identifier.</p>
+    <p>Book access records allow the server to verify existing access again. Retention periods may differ for these records, support correspondence, technical logs and backups. You can ask the app owner about the retention period for a specific record. External services handle and retain the data they receive under their own policies.</p>
+
+    <h2 id="delete-en">How to delete your data</h2>
+    <ul>
+      <li><strong>On your phone.</strong> App data remains until it is replaced or cleared, or you uninstall the app. You can delete downloaded Quran pages separately in Moon Hisab settings. To clear the diagnostic log, open “About” → “Log” → “Clear log”. To clear all local app data, use Android settings.</li>
+      <li><strong>Files and backups.</strong> Delete exported files and any copies separately from the storage location you chose. If you use Android backup, you can manage backups in Google and Android settings.</li>
+      <li><strong>On the server.</strong> Uninstalling the app leaves server records in place. To ask what data is held about you or request correction or deletion, email <a href="mailto:ryogadjira@gmail.com">ryogadjira@gmail.com</a>. Mention Moon Hisab for Android and describe your request. For a book enquiry, include your order number if available. Please leave out passwords and bank details.</li>
+    </ul>
+    <p>Removing the link between your device and an order may end your access to the book. Changes to backups may take longer than changes to the main database.</p>
+    <p class="end"><a href="#en">Back to the English text</a></p>
+  </article>
+</main>
+</body>
+</html>
